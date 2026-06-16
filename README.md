@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Sai Mouneka 👋
 
-<!--
-**ssaimouneka/ssaimouneka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Python Full Stack Developer
 
-Here are some ideas to get you started:
+### Skills
+- Python
+- SQL
+- FastAPI
+- Flask
+- AWS
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- JavaScript
+- React.js
+- Node.js
+
+### Projects
+- Expense Tracker (Coming Soon)
+- Task Management System (Coming Soon)
+- Python Automation Dashboard (Coming Soon)
+
+### Goals for 2026
+- Become a Python Full Stack Developer
+- Build 5 GitHub Projects
+- Land a Software Engineering Job
